@@ -16,5 +16,8 @@ func SetupRoutes(r *gin.Engine) {
 	quiz := r.Group("/quiz")
 	{
 		quiz.GET("/start/:storyID", controllers.StartQuiz)
+		quiz.POST("/generate/:story_id", controllers.GenerateQuestions)
+		quiz.POST("/answer", controllers.SubmitAnswer)
 	}
+
 }
