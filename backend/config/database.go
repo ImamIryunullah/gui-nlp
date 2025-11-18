@@ -24,8 +24,9 @@ func ConnectDatabase() {
 		&models.Jawaban{},
 		&models.SesiQuiz{},
 		&models.JawabanUser{},
+		&models.Leaderboard{},
 	)
 
-	fmt.Println("✅ Database Connected & Migrated")
+	fmt.Println("Database Connected & Migrated")
 	DB = db
 }

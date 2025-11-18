@@ -10,14 +10,13 @@ import (
 )
 
 func GenerateQuestions(c *gin.Context) {
-	// Ambil story_id
+
 	storyID, err := strconv.Atoi(c.Param("story_id"))
 	if err != nil {
 		c.JSON(http.StatusBadRequest, gin.H{"error": "Invalid story_id"})
 		return
 	}
 
-	// Ambil cerita dari DB
 	var story models.CeritaWayang
 	if err := config.DB.First(&story, storyID).Error; err != nil {
 		c.JSON(http.StatusNotFound, gin.H{"error": "Story not found"})
