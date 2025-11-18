@@ -124,7 +124,7 @@ func CalculateSemanticSimilarity(userAnswer, correctAnswer string) float64 {
 }
 
 // ScoreAnswer returns 0-100 score based on answer correctness
-// Threshold: >= 0.75 (75%) similarity = 100 points, otherwise proportional
+
 func ScoreAnswer(userAnswer, correctAnswer string, maxScore float64) float64 {
 	similarity := CalculateSemanticSimilarity(userAnswer, correctAnswer)
 
