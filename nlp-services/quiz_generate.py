@@ -23,7 +23,7 @@ DB_CONFIG = {
 # --- KONFIGURASI MODEL ---
 NER_MODEL_PATH = "models/indobert-ner-wayang-v1/final_model" 
 QG_MODEL_PATH = "models/t5-base-finetuned-question-generation-ap"
-INPUT_FILE = "dataset_test/teks_wayang.txt"
+INPUT_FILE = "dataset_test/teks_wayang1.txt"
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Running on: {device}")
