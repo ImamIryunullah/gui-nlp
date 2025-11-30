@@ -1,0 +1,15 @@
+# Machine Learning & NLP Core
+torch
+transformers
+datasets
+evaluate
+accelerate
+seqeval
+nltk
+numpy
+
+# Translation
+googletrans==4.0.0-rc1
+
+# Database
+mysql-connector-python
