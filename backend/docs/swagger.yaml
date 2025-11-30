@@ -1,0 +1,79 @@
+basePath: /api
+definitions:
+  models.CeritaWayang:
+    properties:
+      content:
+        type: string
+      createdAt:
+        type: string
+      id:
+        type: integer
+      title:
+        type: string
+    type: object
+host: localhost:8080
+info:
+  contact: {}
+  description: Swagger for Wayang Quiz App.
+  title: API Documentation Wayang Quiz
+  version: "1.0"
+paths:
+  /story:
+    get:
+      consumes:
+      - application/json
+      description: Menerima JSON cerita wayang dan menyimpan ke database
+      parameters:
+      - description: Data cerita wayang
+        in: body
+        name: data
+        required: true
+        schema:
+          $ref: '#/definitions/models.CeritaWayang'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Mengambil semua cerita wayang
+      tags:
+      - CeritaWayang
+  /story/upload:
+    post:
+      consumes:
+      - application/json
+      description: Menerima JSON cerita wayang dan menyimpan ke database
+      parameters:
+      - description: Data cerita wayang
+        in: body
+        name: data
+        required: true
+        schema:
+          $ref: '#/definitions/models.CeritaWayang'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Upload cerita wayang baru
+      tags:
+      - CeritaWayang
+swagger: "2.0"
