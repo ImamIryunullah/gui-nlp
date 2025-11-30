@@ -1,0 +1,27 @@
+1. Kategori Makhluk & Kelompok (Entities)
+PERSON	PER	Nama orang, tokoh fiksi, atau dewa.	Duryudana, Arjuna, Semar
+NORP	NORP	Nationalities, Organizations (religious/political), Religious, Political groups. Suku, Bangsa, Agama, atau Kelompok Politik.	Pandawa, Kurawa, Yahudi, Arab, Jawa, Partai Demokrat
+
+2. Kategori Tempat (Places) - Hati-hati, ini sering tertukar!
+GPE	GPE	Geo-Political Entity. Wilayah yang punya pemerintahan (Negara, Kota, Provinsi, Kerajaan).	Kerajaan Hastina, Indonesia, Jakarta, Kadipaten Awangga
+LOC	LOC	Location. Lokasi geografis alam atau wilayah non-politik (Gunung, Sungai, Benua).	Gunung Mahameru, Sungai Gangga, Hutan Dandaka, Asia
+FAC	FAC	Facility. Bangunan buatan manusia (Gedung, Jembatan, Bandara, Jalan raya, Monumen).	Istana Negara, Jembatan Suramadu, Candi Borobudur, Alun-alun
+
+3. Kategori Objek & Organisasi
+ORG		ORG	Organisasi resmi (Perusahaan, Lembaga, Pasukan, Sekolah).	TNI, Google, Pasukan Bhayangkara, Universitas Indonesia
+PRODUCT		PROD	Benda buatan manusia (Kendaraan, Senjata, Makanan, Software). Sangat berguna untuk senjata pusaka.	Keris Pulanggeni, Gada Rujakpala, Mobil Toyota, Windows 10
+WORK_OF_ART	WOA	Judul karya seni (Buku, Lagu, Puisi, Kitab).	Kitab Baratayuda, Lagu Indonesia Raya, Lukisan Monalisa
+
+4. Kategori Waktu & Angka (Numerics)
+DATE		DATE	Tanggal lengkap, hari, bulan, tahun, atau periode waktu absolut.	17 Agustus 1945, Hari Senin, Abad ke-18, Zaman Majapahit
+TIME		TIME	Waktu spesifik dalam sehari (jam/menit) atau durasi.	Pukul 08.00 pagi, selama dua jam
+PERCENT		PCT	Persentase.	50%, dua puluh persen
+MONEY		MONEY	Nilai mata uang.	Rp 50.000, 100 keping emas, 5 Dolar
+QUANTITY	QTY	Ukuran berat, jarak, atau satuan fisik lainnya.	10 kilogram, 5 km, 2 tombak panjangnya
+CARDINAL	CARD	Angka biasa (jumlah hitungan).	Satu, dua, 100, seribu
+ORDINAL		ORD	Urutan / Tingkatan.	Pertama, kedua, kesatu, bungsu (terakhir)
+
+5. Kategori Abstrak & Lainnya
+EVENT		EVT	Peristiwa bernama (Perang, Festival, Bencana Alam, Olahraga).	Perang Baratayuda, Olimpiade, Perang Dunia II, Tsunami Aceh
+LAW		LAW	Dokumen hukum bernama.	UUD 1945, Hukum Karma (jika dianggap hukum alam tertulis)
+LANGUAGE	LANG	Nama bahasa.	Bahasa Sansekerta, Bahasa Jawa, Bahasa Indonesia,

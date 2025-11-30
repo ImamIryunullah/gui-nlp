@@ -1,0 +1,3656 @@
+[
+  {
+    "sentence": "Kisah ini menceritakan kemunculan Raden Gandawardaya dan Raden Gandakusuma, yaitu putra Raden Arjuna yang lahir dari Dewi Jimambang dan Dewi Gandawati.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 34,
+        "end": 52
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 57,
+        "end": 74
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "DEWI JIMAMBANG",
+        "start": 88,
+        "end": 100
+      },
+      {
+        "text": "Dewi Jimambang",
+        "label": "PER",
+        "start": 117,
+        "end": 131
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 136,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "sentence": "Kisah ini adalah kelanjutan dari lakon Sayembara Tasikmadu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "lakon Sayembara Tasikmadu",
+        "label": "WOA",
+        "start": 33,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "sentence": "Kisah ini saya olah dan saya kembangkan dari sumber Serat Pustakaraja Purwa (Ngasinan) yang disusun oleh Ki Tristuti Suryasaputra, yang dipadukan dengan tulisan R. Subalidinata, dengan sedikit pengembangan seperlunya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Serat Pustakaraja Purwa (Ngasinan)",
+        "label": "WOA",
+        "start": 52,
+        "end": 86
+      },
+      {
+        "text": "Ki Tristuti Suryasaputra",
+        "label": "PER",
+        "start": 105,
+        "end": 129
+      },
+      {
+        "text": "R. Subalidinata",
+        "label": "PER",
+        "start": 161,
+        "end": 176
+      }
+    ]
+  },
+  {
+    "sentence": "Kediri, Januari 2018  Heri Purwanto  BAMBANG GANDAWARDAYA DITIPU PATIH SANGKUNI  Di Kerajaan Hastina, Prabu Duryudana dihadap Patih Sangkuni dari Plasajenar, Danghyang Druna dari Sokalima, Adipati Karna dari Awangga, serta Raden Kartawarma dari Tirtatinalang.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kediri",
+        "label": "GPE",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "text": "Januari 2018",
+        "label": "DATE",
+        "start": 8,
+        "end": 20
+      },
+      {
+        "text": "Heri Purwanto",
+        "label": "PER",
+        "start": 22,
+        "end": 35
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 84,
+        "end": 100
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 102,
+        "end": 117
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 126,
+        "end": 140
+      },
+      {
+        "text": "Plasajenar",
+        "label": "GPE",
+        "start": 146,
+        "end": 156
+      },
+      {
+        "text": "Danghyang Druna",
+        "label": "PER",
+        "start": 158,
+        "end": 173
+      },
+      {
+        "text": "Sokalima",
+        "label": "GPE",
+        "start": 179,
+        "end": 187
+      },
+      {
+        "text": "Adipati Karna",
+        "label": "PER",
+        "start": 189,
+        "end": 202
+      },
+      {
+        "text": "Awangga",
+        "label": "GPE",
+        "start": 208,
+        "end": 215
+      },
+      {
+        "text": "Raden Kartawarma",
+        "label": "PER",
+        "start": 223,
+        "end": 239
+      },
+      {
+        "text": "Tirtatinalang",
+        "label": "GPE",
+        "start": 245,
+        "end": 258
+      }
+    ]
+  },
+  {
+    "sentence": "Dalam pertemuan itu, Patih Sangkuni melaporkan bahwa, ia dan para Kurawa baru saja bertemu seorang pemuda bernama Bambang Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 21,
+        "end": 35
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 66,
+        "end": 72
+      },
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 114,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "sentence": "Para Kurawa mengira pemuda ini adalah mata-mata musuh dan mereka pun berusaha menangkapnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 5,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, pemuda bernama Bambang Gandawardaya itu ternyata sangat sakti dan mampu mengatasi para Kurawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 22,
+        "end": 42
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 94,
+        "end": 100
+      }
+    ]
+  },
+  {
+    "sentence": "Patih Sangkuni lalu bertanya apa yang menjadi tujuan Bambang Gandawardaya memasuki wilayah Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 53,
+        "end": 73
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 91,
+        "end": 107
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya menjawab ia sedang mencari ayah kandungnya yang bernama Raden Premadi.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 77,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "sentence": "Patih Sangkuni bertanya apakah Bambang Gandawardaya sudah tahu seperti apa wajah ayahnya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 31,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya menjawab dirinya sejak masih dalam kandungan sudah ditinggal pergi oleh ayahnya, sehingga tidak pernah tahu seperti apa wajah orang yang bernama Raden Premadi.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 166,
+        "end": 179
+      }
+    ]
+  },
+  {
+    "sentence": "Mendengar itu, akal licik Patih Sangkuni segera bekerja.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 26,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun berkata bahwa Raden Premadi sudah menjadi raja di Kerajaan Hastina, bergelar Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 21,
+        "end": 34
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 57,
+        "end": 73
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 84,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "sentence": "Ia lalu mengajak Bambang Gandawardaya untuk menghadap ke istana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 17,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "sentence": "Demikianlah Patih Sangkuni bercerita.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 12,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "sentence": "Ia berkata Bambang Gandawardaya saat ini sudah berada di paseban luar bersama para Kurawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 11,
+        "end": 31
+      },
+      {
+        "text": "paseban luar",
+        "label": "FAC",
+        "start": 57,
+        "end": 69
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 83,
+        "end": 89
+      }
+    ]
+  },
+  {
+    "sentence": "Hendaknya Prabu Duryudana pura-pura memiliki nama asli Raden Premadi dan menerimanya sebagai putra.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 10,
+        "end": 25
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 55,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "sentence": "Danghyang Druna dan Adipati Karna tidak setuju mendengar usulan Patih Sangkuni tersebut.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Danghyang Druna",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Adipati Karna",
+        "label": "PER",
+        "start": 20,
+        "end": 33
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 64,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "sentence": "Alangkah baiknya berterus terang saja kepada Bambang Gandawardaya, bahwa Raden Premadi adalah nama kecil Raden Arjuna yang saat ini berada di Kesatrian Madukara, wilayah Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 45,
+        "end": 65
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 73,
+        "end": 86
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 105,
+        "end": 117
+      },
+      {
+        "text": "Kesatrian Madukara",
+        "label": "GPE",
+        "start": 142,
+        "end": 160
+      },
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 170,
+        "end": 185
+      }
+    ]
+  },
+  {
+    "sentence": "Patih Sangkuni menjelaskan bahwa ini adalah kesempatan untuk mengadu domba antara para Pandawa dengan keturunan mereka.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 87,
+        "end": 94
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya ini sangat sakti, dan kesaktiannya dapat dimanfaatkan untuk menyerang Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 91,
+        "end": 106
+      }
+    ]
+  },
+  {
+    "sentence": "Apabila para Pandawa kalah, maka ini adalah keuntungan bagi pihak Kurawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 66,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "sentence": "Sebaliknya, apabila Bambang Gandawardaya yang tewas, maka para Kurawa juga tidak dirugikan sama sekali.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 20,
+        "end": 40
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 63,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "sentence": "Adipati Karna merasa cara ini licik dan tidak kesatria.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Adipati Karna",
+        "label": "PER",
+        "start": 0,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Patih Sangkuni menjawab bahwa perang itu tidak melulu menggunakan otot dan senjata, tetapi juga harus menggunakan akal dan siasat.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 7,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "sentence": "Tidak peduli disebut licik atau jantan, yang penting hasil akhirnya adalah menang dan mengalahkan musuh.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Prabu Duryudana senang mendengar rencana Patih Sangkuni.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 41,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun menyetujui siasat tersebut dan melarang Danghyang Druna serta Adipati Karna untuk membocorkannya kepada Bambang Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Danghyang Druna",
+        "label": "PER",
+        "start": 47,
+        "end": 62
+      },
+      {
+        "text": "Adipati Karna",
+        "label": "PER",
+        "start": 69,
+        "end": 82
+      },
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 111,
+        "end": 131
+      }
+    ]
+  },
+  {
+    "sentence": "BAMBANG GANDAWARDAYA DITUGASI MEMBUNUH PARA PANDAWA  Karena Prabu Duryudana sudah setuju, Patih Sangkuni pun keluar untuk menjemput Bambang Gandawardaya dan mengajaknya masuk.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 60,
+        "end": 75
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 90,
+        "end": 104
+      },
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 132,
+        "end": 152
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana menyambut pemuda itu dan mengakuinya sebagai putra.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "sentence": "Ia juga berkata bahwa dulu semasa masih muda, ia memiliki nama Raden Premadi.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 63,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya merasa bimbang.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "sentence": "Ia berkata bahwa ibunya pernah bercerita tentang ciri-ciri Raden Premadi, yaitu berwajah tampan dan berbadan sedang, tidak gemuk juga tidak kurus.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 59,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, mengapa Prabu Duryudana bertubuh gemuk dan tinggi besar?",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 15,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana menjawab, bahwa laki-laki setelah melewati usia empat puluh pada umumnya berubah menjadi gemuk.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "sentence": "Yang terpenting adalah wajahnya tetap tampan sesuai ciri-ciri yang diceritakan ibu Bambang Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 83,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya lalu bertanya apakah ibunya masih sering diingat oleh Prabu Duryudana?",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 75,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana langsung menjawab bahwa dirinya selalu ingat pada istrinya tersebut.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya segera bertanya siapakah nama ibunya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana seketika bingung, karena pemuda ini ternyata sedang menjebaknya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "sentence": "Patih Sangkuni tidak kurang akal.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun berkata bohong, bahwa Prabu Duryudana seorang raja agung yang memiliki banyak istri dan selir di mana-mana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 29,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "sentence": "Sudah tentu Prabu Duryudana lupa jika harus merinci satu persatu siapa saja wanita yang pernah ia nikahi.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 12,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "sentence": "Oleh sebab itu, Bambang Gandawardaya sebaiknya yang lebih dulu menceritakan asal usulnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 16,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "sentence": "Lagipula sungguh tidak sopan bila Bambang Gandawardaya main tebak-tebakan dengan ayah sendiri.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 34,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya terbujuk ucapan Patih Sangkuni yang lembut dan meyakinkan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 37,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun berterus terang bahwa ibunya adalah Dewi Jimambang, putri dari Bagawan Wilawuk di Padepokan Pringcendani.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Jimambang",
+        "label": "PER",
+        "start": 43,
+        "end": 57
+      },
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 70,
+        "end": 85
+      },
+      {
+        "text": "Padepokan Pringcendani",
+        "label": "FAC",
+        "start": 89,
+        "end": 111
+      }
+    ]
+  },
+  {
+    "sentence": "Ibunya itu pernah bercerita bahwa ayah kandung Bambang Gandawardaya adalah Raden Premadi dari Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 47,
+        "end": 67
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 75,
+        "end": 88
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 94,
+        "end": 110
+      }
+    ]
+  },
+  {
+    "sentence": "Itulah sebabnya, Bambang Gandawardaya hari ini datang untuk bisa bertemu ayahnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 17,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "sentence": "Tak disangka, ayahnya kini telah menjadi raja, bergelar Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 56,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana berkata dirinya tidak pernah lupa kepada Dewi Jimambang.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Dewi Jimambang",
+        "label": "PER",
+        "start": 57,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "sentence": "Sayang sekali ia masih memiliki urusan besar yang sampai saat ini belum beres.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Andai urusan itu terselesaikan, maka ia pasti akan pergi ke Padepokan Pringcendani untuk menjemput Dewi Jimambang.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Padepokan Pringcendani",
+        "label": "FAC",
+        "start": 60,
+        "end": 82
+      },
+      {
+        "text": "Dewi Jimambang",
+        "label": "PER",
+        "start": 99,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "sentence": "Bambang Gandawardaya pun bertanya urusan apa kiranya yang begitu memberatkan Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 77,
+        "end": 92
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 77,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "sentence": "Sebagai anak, tentu ia ingin berbakti membantu mengatasi masalah tersebut.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Prabu Duryudana berkata bahwa ia memiliki dua orang musuh bernama Arya Wrekodara dan Raden Arjuna yang tinggal di Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 66,
+        "end": 80
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 85,
+        "end": 97
+      },
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 114,
+        "end": 129
+      }
+    ]
+  },
+  {
+    "sentence": "Andai saja Bambang Gandawardaya bisa membantu meringkus atau membunuh mereka, tentu Prabu Duryudana akan sangat berterima kasih.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 11,
+        "end": 31
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 84,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "sentence": "Mendengar itu, Bambang Gandawardaya langsung menyatakan bersedia.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 15,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun mohon restu untuk berangkat menyerang Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 45,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana sangat senang mendengarnya dan ia pun menerima Bambang Gandawardaya sebagai pangeran di Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 63,
+        "end": 83
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 104,
+        "end": 120
+      }
+    ]
+  },
+  {
+    "sentence": "Mulai saat itu, Bambang Gandawardaya boleh disebut dengan nama Raden Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bambang Gandawardaya",
+        "label": "PER",
+        "start": 16,
+        "end": 36
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 63,
+        "end": 81
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya berterima kasih atas kebaikan Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 49,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "sentence": "Sebelum berangkat, ia berniat menitipkan istrinya di Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 53,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "sentence": "Pemuda itu lalu mengheningkan cipta membaca mantra.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Tiba-tiba dari cincinnya keluar asap yang berubah menjadi seorang perempuan cantik.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Perempuan itu adalah istri Raden Gandawardaya yang bernama Dewi Grantangsasi.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 27,
+        "end": 45
+      },
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 59,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "sentence": "Tadi ketika dikepung para Kurawa, ia sengaja menyembunyikan istrinya itu di dalam cincin demi keamanan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 26,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "sentence": "Kini setelah bertemu Prabu Duryudana, maka Dewi Grantangsasi hendak dititipkan kepadanya dan tentu akan lebih aman jika tinggal di dalam Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 21,
+        "end": 36
+      },
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 43,
+        "end": 60
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 137,
+        "end": 153
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana tidak keberatan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "sentence": "Ia berkata memiliki dua orang anak bernama Raden Lesmana Mandrakumara dan Dewi Lesmanawati.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Lesmana Mandrakumar",
+        "label": "PER",
+        "start": 43,
+        "end": 68
+      },
+      {
+        "text": "Dewi Lesmanawati",
+        "label": "PER",
+        "start": 74,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "sentence": "Biarlah Dewi Grantangsasi tinggal bersama kedua iparnya tersebut di dalam istana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 8,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya berterima kasih.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "sentence": "Ia lalu pamit kepada istrinya untuk pergi menyerang Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 52,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "sentence": "Dewi Grantangsasi meminta diajak serta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Raden Gandawardaya keberatan karena lawan yang dihadapi sangat kuat, sehingga lebih aman apabila istrinya itu tinggal di istana Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 7,
+        "end": 25
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 135,
+        "end": 151
+      }
+    ]
+  },
+  {
+    "sentence": "Lagipula jika Dewi Grantangsasi ikut serta, maka perhatian Raden Gandawardaya akan terbagi dan ia tidak dapat berperang dengan sepenuh hati.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 14,
+        "end": 31
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 59,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "sentence": "Dewi Grantangsasi dapat memahami maksud suaminya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "sentence": "Ia hanya bisa melepas kepergian Raden Gandawardaya dengan disertai doa kemenangan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 32,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana pun memerintahkan Patih Sangkuni agar mengawal kepergian pemuda itu bersama para Kurawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 34,
+        "end": 48
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 97,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "sentence": "Setelah dirasa cukup, ia lalu membubarkan pertemuan dan membawa Dewi Grantangsasi masuk ke dalam istana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 64,
+        "end": 81
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN GANDAWARDAYA MENYERANG KERAJAAN AMARTA  Di tapal batas Kerajaan Amarta, Arya Wrekodara sedang berlatih perang bersama Raden Antareja dan Raden Gatutkaca.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 61,
+        "end": 76
+      },
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 78,
+        "end": 92
+      },
+      {
+        "text": "Raden Antareja",
+        "label": "PER",
+        "start": 124,
+        "end": 138
+      },
+      {
+        "text": "Raden Gatutkaca",
+        "label": "PER",
+        "start": 143,
+        "end": 158
+      }
+    ]
+  },
+  {
+    "sentence": "Ia melatih kedua putranya itu bagaimana cara memimpin pasukan besar, cara menyusun formasi barisan, dan juga bagaimana caranya menembus barisan lawan.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Tiba-tiba Raden Gandawardaya datang bersama para Kurawa menyerang mereka.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 10,
+        "end": 28
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 49,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "sentence": "Arya Wrekodara dan kedua putranya terkejut karena pihak Kerajaan Hastina tiba-tiba datang menyerang tanpa sebab apa pun.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 56,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "sentence": "Yang lebih mengejutkan lagi, ternyata para Kurawa memiliki jago seorang pemuda yang begitu sakti.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 43,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "sentence": "Pertempuran pun meletus.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Setelah bertarung cukup lama, Arya Wrekodara, Raden Antareja, dan Raden Gatutkaca akhirnya lumpuh terkena Aji Pedut Wisa yang dikerahkan Raden Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 30,
+        "end": 44
+      },
+      {
+        "text": "Raden Antareja",
+        "label": "PER",
+        "start": 46,
+        "end": 60
+      },
+      {
+        "text": "Raden Gatutkaca",
+        "label": "PER",
+        "start": 66,
+        "end": 81
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 106,
+        "end": 120
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 137,
+        "end": 155
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya pun menyerahkan ketiga lawannya itu kepada para Kurawa untuk dibawa ke hadapan Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 67,
+        "end": 73
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 98,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "sentence": "Seorang diri ia lalu melanjutkan perjalanan untuk mencari musuh yang kedua, yaitu Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 82,
+        "end": 94
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN GANDAKUSUMA BERPAMITAN KEPADA IBU DAN KAKEKNYA  Di Kerajaan Tasikmadu, Prabu Gandasena dihadap putri dan cucunya, yaitu Dewi Gandawati dan Raden Gandakusuma.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Tasikmadu",
+        "label": "GPE",
+        "start": 57,
+        "end": 75
+      },
+      {
+        "text": "Prabu Gandasena",
+        "label": "PER",
+        "start": 77,
+        "end": 92
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 126,
+        "end": 140
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 145,
+        "end": 162
+      }
+    ]
+  },
+  {
+    "sentence": "Belasan tahun yang lalu, Prabu Gandasena mengadakan sayembara untuk memperebutkan Dewi Gandawati, yaitu melalui pertandingan melawan putra bungsunya yang bernama Raden Citraganda.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Gandasena",
+        "label": "PER",
+        "start": 25,
+        "end": 40
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 82,
+        "end": 96
+      },
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 162,
+        "end": 178
+      }
+    ]
+  },
+  {
+    "sentence": "Dalam sayembara itu, Raden Citraganda berhasil dikalahkan oleh Raden Arjuna dari keluarga Pandawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 21,
+        "end": 37
+      },
+      {
+        "text": "sayembara",
+        "label": "EVT",
+        "start": 6,
+        "end": 15
+      },
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 21,
+        "end": 37
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PANDAWA",
+        "start": 63,
+        "end": 75
+      },
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 90,
+        "end": 97
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna pun menikah dengan Dewi Gandawati yang berwajah mirip Dewi Angraeni (istri Prabu Palgunadi yang bunuh diri setelah menolak cinta Raden Arjuna).",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 32,
+        "end": 46
+      },
+      {
+        "text": "Dewi Angraeni",
+        "label": "PER",
+        "start": 67,
+        "end": 80
+      },
+      {
+        "text": "Prabu Palgunadi",
+        "label": "PER",
+        "start": 88,
+        "end": 103
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "sentence": "Setelah Dewi Gandawati mengandung dan melahirkan seorang bayi laki-laki, Raden Arjuna pun pamit kembali ke Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 8,
+        "end": 22
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 73,
+        "end": 85
+      },
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 107,
+        "end": 122
+      }
+    ]
+  },
+  {
+    "sentence": "Putranya itu diberi nama Raden Gandakusuma.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 25,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandakusuma diasuh dan dibesarkan sang paman, yaitu Raden Citraganda.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 58,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "sentence": "Semua kasih sayang Raden Citraganda tercurah pada keponakannya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 19,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, setelah Raden Gandakusuma tumbuh remaja, Raden Citraganda meninggal dunia karena sakit.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 15,
+        "end": 32
+      },
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 48,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandakusuma sangat kehilangan sosok paman yang selama ini sudah seperti ayahnya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "sentence": "Hal ini membuatnya rindu kepada sosok ayah kandungnya.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Maka, ia pun memberanikan diri untuk bertanya kepada sang ibu tentang siapa dan di mana ayah kandungnya berada.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Dewi Gandawati sebenarnya keberatan apabila Raden Gandakusuma meninggalkan Kerajaan Tasikmadu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 44,
+        "end": 61
+      },
+      {
+        "text": "Kerajaan Tasikmadu",
+        "label": "GPE",
+        "start": 75,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Raden Gandakusuma berhasil meyakinkan ibunya bahwa ia hanya ingin bertemu dengan sang ayah saja, dan setelah itu kembali lagi ke Kerajaan Tasikmadu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 7,
+        "end": 24
+      },
+      {
+        "text": "Kerajaan Tasikmadu",
+        "label": "GPE",
+        "start": 136,
+        "end": 154
+      }
+    ]
+  },
+  {
+    "sentence": "Mendengar itu, Dewi Gandawati pun bercerita bahwa ayah kandung Raden Gandakusuma adalah kesatria Panengah Pandawa dari Kerajaan Amarta, yang bernama Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 15,
+        "end": 29
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 63,
+        "end": 80
+      },
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 106,
+        "end": 113
+      },
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 119,
+        "end": 134
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 149,
+        "end": 161
+      }
+    ]
+  },
+  {
+    "sentence": "Mendengar kisah tersebut, semakin mantab hati Raden Gandakusuma untuk bisa bertemu dengannya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 46,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "sentence": "Maka, di hari itu Raden Gandakusuma pun berpamitan kepada Prabu Gandasena dan Dewi Gandawati untuk berangkat ke Kerajaan Amarta.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 18,
+        "end": 35
+      },
+      {
+        "text": "Prabu Gandasena",
+        "label": "PER",
+        "start": 58,
+        "end": 73
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 78,
+        "end": 92
+      },
+      {
+        "text": "Kerajaan Amarta",
+        "label": "GPE",
+        "start": 112,
+        "end": 127
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Gandasena dan Dewi Gandawati tidak bisa mencegah dan hanya bisa memberikan restu kepada pemuda yang penuh semangat tersebut.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Gandasena",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 20,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN LESMANA MANDRAKUMARA MERAYU DEWI GRANTANGSASI  Sementara itu di Kerajaan Hastina, Dewi Grantangsasi istri Raden Gandawardaya sedang duduk di puri tamu, menunggu kepulangan suaminya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 70,
+        "end": 86
+      },
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 88,
+        "end": 105
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 112,
+        "end": 130
+      }
+    ]
+  },
+  {
+    "sentence": "Tiba-tiba datang sang pangeran mahkota, yaitu Raden Lesmana Mandrakumara mendekati dirinya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Lesmana Mandrakumara",
+        "label": "PER",
+        "start": 46,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "sentence": "Tidak sekadar mendekati, namun pemuda cengeng itu juga berani menggoda macam-macam.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Dewi Grantangsasi merasa risih karena Raden Lesmana Mandrakumara berani merayu ipar sendiri.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Raden Lesmana Mandrakumara",
+        "label": "PER",
+        "start": 38,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Lesmana yang polos dan manja berkata terus terang bahwa Raden Gandawardaya sudah dibohongi ayahnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Lesmana",
+        "label": "PER",
+        "start": 0,
+        "end": 13
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 62,
+        "end": 80
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Duryudana dan Raden Premadi bukanlah orang yang sama, atau dengan kata lain, Raden Gandawardaya bukanlah putra Prabu Duryudana, sehingga bukan pula saudara Raden Lesmana Mandrakumara.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 20,
+        "end": 33
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 83,
+        "end": 101
+      },
+      {
+        "text": "Raden Lesmana Mandrakumara",
+        "label": "PER",
+        "start": 162,
+        "end": 188
+      }
+    ]
+  },
+  {
+    "sentence": "Dewi Grantangsasi terkejut mendengarnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "sentence": "Ternyata suaminya telah ditipu Prabu Duryudana dan Patih Sangkuni.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 31,
+        "end": 46
+      },
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 51,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "sentence": "Melihat Dewi Grantangsasi bimbang dan ketakutan, Raden Lesmana Mandrakumara semakin gencar merayu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 8,
+        "end": 25
+      },
+      {
+        "text": "Raden Lesmana Mandrakumara",
+        "label": "PER",
+        "start": 49,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "sentence": "Ia mendesak perempuan itu agar bersedia menikah dengannya yang kaya raya dan juga calon raja.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Ia juga menyarankan agar Dewi Grantangsasi meninggalkan suami yang miskin macam Raden Gandawardaya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 25,
+        "end": 42
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 80,
+        "end": 98
+      }
+    ]
+  },
+  {
+    "sentence": "Dewi Grantangsasi menolak permintaan Raden Lesmana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Raden Lesmana",
+        "label": "PER",
+        "start": 37,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "sentence": "Hal ini membuat Raden Lesmana marah dan berniat memerkosa perempuan itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Lesmana",
+        "label": "PER",
+        "start": 16,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "sentence": "Dewi Grantangsasi berusaha menghindar sambil membaca mantra aji sirep yang pernah diajarkan suaminya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "aji sirep",
+        "label": "PROD",
+        "start": 60,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "sentence": "Begitu terkena ajian tersebut, Raden Lesmana langsung jatuh tak sadarkan diri.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Lesmana",
+        "label": "PER",
+        "start": 31,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "sentence": "Kesempatan ini segera digunakan Dewi Grantangsasi untuk meloloskan diri dari Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 32,
+        "end": 49
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 77,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "sentence": "Ilmu sirep yang dipelajari Dewi Grantangsasi belumlah sempurna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Ilmu sirep",
+        "label": "PROD",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 27,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "sentence": "Dalam waktu sebentar, Raden Lesmana Mandrakumara sudah bangun dari tidur.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Lesmana Mandrakumara",
+        "label": "PER",
+        "start": 22,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, ia kebingungan karena perempuan yang hendak diperkosanya sudah kabur.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Dengan merengek manja, ia lalu pergi melapor kepada sang ayah, yaitu Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 69,
+        "end": 84
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN GANDAWARDAYA MENGHADAPI RADEN ARJUNA  Sementara itu, Raden Gandawardaya yang telah mengalahkan Arya Wrekodara dan kedua anaknya kini bertemu dengan Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 59,
+        "end": 77
+      },
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 101,
+        "end": 115
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 154,
+        "end": 166
+      }
+    ]
+  },
+  {
+    "sentence": "Begitu mengetahui bahwa Raden Gandawardaya adalah utusan Kerajaan Hastina yang hendak menangkap dirinya, Raden Arjuna pun marah dan menerima tantangan pemuda tersebut.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 24,
+        "end": 42
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 57,
+        "end": 73
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 105,
+        "end": 117
+      }
+    ]
+  },
+  {
+    "sentence": "Maka, terjadilah pertarungan antara mereka berdua.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Raden Arjuna pada mulanya meremehkan kemampuan Raden Gandawardaya yang jauh lebih muda darinya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 47,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "sentence": "Karena sifat meremehkan itulah, ia menjadi lengah dan terdesak oleh kesaktian lawan.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Hingga akhirnya, Raden Gandawardaya mengerahkan Aji Pedut Wisa ke arahnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 17,
+        "end": 35
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 48,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna terkejut dan hampir saja lumpuh terkena asap beracun milik lawan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, dengan Aji Saipi Angin ia berhasil meloloskan diri.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Aji Saipi Angin",
+        "label": "PROD",
+        "start": 14,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna yang mundur dari pertarungan kemudian bertemu Prabu Kresna yang datang dari Kerajaan Dwarawati untuk mengunjungi para Pandawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 59,
+        "end": 71
+      },
+      {
+        "text": "Kerajaan Dwarawati",
+        "label": "GPE",
+        "start": 89,
+        "end": 107
+      },
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 131,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna pun melaporkan adanya musuh yang menyerang dirinya dan sudah berhasil menangkap Arya Wrekodara, Raden Antareja, dan Raden Gatutkaca.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 93,
+        "end": 107
+      },
+      {
+        "text": "Raden Antareja",
+        "label": "PER",
+        "start": 109,
+        "end": 123
+      },
+      {
+        "text": "Raden Gatutkaca",
+        "label": "PER",
+        "start": 129,
+        "end": 144
+      }
+    ]
+  },
+  {
+    "sentence": "Terus terang Raden Arjuna kalah dan ingin meminta bantuan kepada Prabu Kresna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 13,
+        "end": 25
+      },
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 65,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Prabu Kresna menolak turun tangan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 7,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "sentence": "Ia berkata bahwa dirinya tidak ditakdirkan untuk menghadapi pemuda bernama Raden Gandawardaya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 75,
+        "end": 93
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 75,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "sentence": "Usai berkata demikian, Prabu Kresna lalu mengajak Raden Arjuna pergi mencari jago yang dapat digunakan untuk menghadapi utusan para Kurawa tersebut.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 23,
+        "end": 35
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 50,
+        "end": 62
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 132,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN GANDAKUSUMA MENGHADAPI RADEN GANDAWARDAYA  Dalam perjalanan mencari jago, Prabu Kresna dan Raden Arjuna berjumpa Raden Gandakusuma yang memperkenalkan dirinya berasal dari Kerajaan Tasikmadu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 80,
+        "end": 92
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 97,
+        "end": 109
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 119,
+        "end": 136
+      },
+      {
+        "text": "Kerajaan Tasikmadu",
+        "label": "GPE",
+        "start": 178,
+        "end": 196
+      }
+    ]
+  },
+  {
+    "sentence": "Betapa terkejut hati Raden Arjuna begitu mengetahui ternyata pemuda ini adalah putranya sendiri yang lahir dari Dewi Gandawati.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 21,
+        "end": 33
+      },
+      {
+        "text": "Dewi Gandawati",
+        "label": "PER",
+        "start": 112,
+        "end": 126
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Prabu Kresna dengan tegas berkata, Raden Gandakusuma akan diakui sebagai putra Pandawa apabila mampu mengalahkan Raden Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 7,
+        "end": 19
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 42,
+        "end": 59
+      },
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 86,
+        "end": 93
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 120,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "sentence": "Mendengar syarat tersebut, Raden Gandakusuma segera bertindak.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 27,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "sentence": "Ia bergegas maju dan bertemu Raden Gandawardaya yang sedang mengejar Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 29,
+        "end": 47
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 69,
+        "end": 81
+      }
+    ]
+  },
+  {
+    "sentence": "Kedua pemuda itu lalu saling memperkenalkan diri.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Raden Gandakusuma berkata bahwa dirinyalah yang akan menghalangi Raden Gandawardaya apabila masih ingin menangkap Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 65,
+        "end": 83
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 114,
+        "end": 126
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya marah dan menyerangnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "sentence": "Kedua pemuda itu lalu terlibat pertarungan sengit.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Raden Gandawardaya terkejut melihat Raden Gandakusuma begitu cekatan dan mampu mengimbangi dirinya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 36,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "sentence": "Tidak hanya itu, ilmu kesaktian Raden Gandakusuma ternyata sangat mirip dengan yang ia pelajari.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 32,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "sentence": "Ketika Raden Gandawardaya mengerahkan Aji Pedut Wisa, ternyata Raden Gandakusuma juga mampu mengerahkan ilmu yang sama.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 7,
+        "end": 25
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 38,
+        "end": 52
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 63,
+        "end": 80
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya pun terheran-heran, dari mana asalnya Raden Gandakusuma bisa menguasai Aji Pedut Wisa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 57,
+        "end": 74
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 90,
+        "end": 104
+      }
+    ]
+  },
+  {
+    "sentence": "Karena melamun, Raden Gandawardaya menjadi lengah sesaat dan Raden Gandakusuma pun bertindak cepat meringkus tubuhnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 16,
+        "end": 34
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 61,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandakusuma menghadapkan Raden Gandawardaya kepada Prabu Kresna dan Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 31,
+        "end": 49
+      },
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 57,
+        "end": 69
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 74,
+        "end": 86
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya yang sudah kalah meminta dirinya dihukum mati saja.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Kresna berkata soal hukuman mati urusan mudah, yang penting ia lebih dulu ingin mengetahui dari mana asal usul Raden Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 117,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya pun bercerita bahwa dirinya adalah putra Raden Premadi dengan Dewi Jimambang.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 60,
+        "end": 73
+      },
+      {
+        "text": "Dewi Jimambang",
+        "label": "PER",
+        "start": 81,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "sentence": "Ayahnya berasal dari Kerajaan Hastina, dan ibunya adalah putri Bagawan Wilawuk dari Padepokan Pringcendani.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 21,
+        "end": 37
+      },
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 63,
+        "end": 78
+      },
+      {
+        "text": "Padepokan Pringcendani",
+        "label": "FAC",
+        "start": 84,
+        "end": 106
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Kresna bertanya apakah Raden Gandawardaya sudah mengetahui wajah ayah kandungnya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 29,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya menjawab dirinya telah bertemu Raden Premadi yang kini menjadi raja di Kerajaan Hastina, bergelar Prabu Duryudana.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 50,
+        "end": 63
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 90,
+        "end": 106
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 117,
+        "end": 132
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Kresna tersenyum dan berkata bahwa Raden Premadi bukanlah nama lain Prabu Duryudana, melainkan nama Raden Arjuna sewaktu muda.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 41,
+        "end": 54
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 74,
+        "end": 89
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 106,
+        "end": 118
+      }
+    ]
+  },
+  {
+    "sentence": "Dengan kata lain, orang yang hendak ditangkap Raden Gandawardaya adalah ayahnya sendiri.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 46,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya tidak percaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "sentence": "Ia menuduh Prabu Kresna berbohong untuk menipu dirinya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 11,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN GANDAWARDAYA DIDATANGI BAGAWAN WILAWUK  Raden Gandawardaya masih bersikeras ingin dihukum mati daripada malu bertemu Prabu Duryudana dengan membawa kekalahan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 46,
+        "end": 64
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 123,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, sebelum mati ia ingin bertanya lebih dulu kepada Raden Gandakusuma mengapa bisa mengerahkan Aji Pedut Wisa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 56,
+        "end": 73
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 99,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "sentence": "Ia tidak ingin mati penasaran karena dikalahkan oleh musuh yang memiliki ilmu kesaktian sama persis dengan dirinya.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Raden Gandakusuma menjawab sejak kecil ia diasuh dan dididik oleh pamannya yang bernama Raden Citraganda.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 88,
+        "end": 104
+      }
+    ]
+  },
+  {
+    "sentence": "Termasuk Aji Pedut Wisa juga ia pelajari dari pamannya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 9,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, kini sang paman telah meninggal dan ia pun pergi mencari ayah kandungnya, yaitu Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 87,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya lalu bertanya dari mana almarhum Raden Citraganda mempelajari Aji Pedut Wisa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 52,
+        "end": 68
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 81,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandakusuma menjawab, pamannya itu pernah bercerita bahwa ia memiliki guru bernama Bagawan Wilawuk dari Padepokan Pringcendani.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      },
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 89,
+        "end": 104
+      },
+      {
+        "text": "Padepokan Pringcendani",
+        "label": "FAC",
+        "start": 110,
+        "end": 132
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna membenarkan hal itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "sentence": "Ia berkata bahwa dulu Raden Citraganda memang pernah berguru kepada Bagawan Wilawuk.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Citraganda",
+        "label": "PER",
+        "start": 22,
+        "end": 38
+      },
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 68,
+        "end": 83
+      }
+    ]
+  },
+  {
+    "sentence": "Tiba-tiba orang yang bernama Bagawan Wilawuk datang.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 29,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna segera menyembah hormat kepada mertuanya itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya heran melihat sikap Raden Arjuna dan ia pun bertanya kepada sang kakek bagaimana cerita yang sebenarnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 39,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "sentence": "Bagawan Wilawuk berkata bahwa Raden Premadi yang dicari-cari Raden Gandawardaya adalah Raden Arjuna yang ada di depannya kini.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 30,
+        "end": 43
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 61,
+        "end": 79
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 87,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya bertanya mengapa tidak sejak awal Bagawan Wilawuk menceritakan hal ini, sehingga dirinya tidak sampai tersesat salah jalan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 53,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "sentence": "Bagawan Wilawuk meminta maaf karena ia sendiri juga tidak mengetahui kalau Raden Premadi kini telah berganti nama menjadi Raden Arjuna.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Raden Premadi",
+        "label": "PER",
+        "start": 75,
+        "end": 88
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 122,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "sentence": "Tiba-tiba datang pula Dewi Grantangsasi yang menceritakan bahwa Prabu Duryudana bukanlah ayah kandung Raden Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 22,
+        "end": 39
+      },
+      {
+        "text": "Prabu Duryudana",
+        "label": "PER",
+        "start": 64,
+        "end": 79
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 102,
+        "end": 120
+      }
+    ]
+  },
+  {
+    "sentence": "Itulah sebabnya Dewi Grantangsasi memilih kabur meninggalkan Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 16,
+        "end": 33
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 61,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya menangis penuh penyesalan setelah mendengar penjelasan dari kakek dan istrinya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun menyembah kaki Raden Arjuna memohon maaf atas segala kelancangannya tadi.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 22,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "sentence": "RADEN GANDAWARDAYA MEMBEBASKAN ARYA WREKODARA  Raden Arjuna membangunkan Raden Gandawardaya yang bersujud di hadapannya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 47,
+        "end": 59
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 73,
+        "end": 91
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Prabu Kresna mencegah mereka berpelukan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 7,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "sentence": "Dengan tegas Prabu Kresna berkata bahwa hukuman mati harus tetap dilaksanakan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 13,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandawardaya terkejut namun ia pasrah menyerahkan lehernya untuk dipenggal.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 0,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Kresna lalu berkata bahwa hukuman mati bisa dihapuskan asalkan Raden Gandawardaya mampu membebaskan Arya Wrekodara dan kedua putranya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 69,
+        "end": 87
+      },
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 106,
+        "end": 120
+      }
+    ]
+  },
+  {
+    "sentence": "Mendengar itu, Raden Gandawardaya segera bergegas mengejar para Kurawa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 15,
+        "end": 33
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 64,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Gandakusuma tidak mau ketinggalan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "sentence": "Ia pun ikut mengejar di belakang kakaknya.",
+    "status": "skipped",
+    "entities": []
+  },
+  {
+    "sentence": "Kedua pemuda itu akhirnya berhasil menyusul Patih Sangkuni dan para Kurawa yang sedang dalam perjalanan pulang menuju Kerajaan Hastina dengan membawa ketiga tawanan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 44,
+        "end": 58
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 68,
+        "end": 74
+      },
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 118,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "sentence": "Di sepanjang jalan, para Kurawa memukuli Arya Wrekodara, Raden Antareja, dan Raden Gatutkaca yang masih lemas karena pengaruh Aji Pedut Wisa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 25,
+        "end": 31
+      },
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 41,
+        "end": 55
+      },
+      {
+        "text": "Raden Antareja",
+        "label": "PER",
+        "start": 57,
+        "end": 71
+      },
+      {
+        "text": "Raden Gatutkaca",
+        "label": "PER",
+        "start": 77,
+        "end": 92
+      },
+      {
+        "text": "Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 126,
+        "end": 140
+      }
+    ]
+  },
+  {
+    "sentence": "Tiba-tiba muncul Raden Gandawardaya dan Raden Gandakusuma menghadang mereka.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 17,
+        "end": 35
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 40,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "sentence": "Kedua pemuda itu bersama-sama mengerahkan ilmu penawar Aji Pedut Wisa.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "ilmu penawar Aji Pedut Wisa",
+        "label": "PROD",
+        "start": 42,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "sentence": "Seketika Arya Wrekodara dan kedua putranya pun pulih kembali dan segera berontak membebaskan diri dari ikatan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 9,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "sentence": "Patih Sangkuni dan para Kurawa terkejut ketakutan.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Patih Sangkuni",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Kurawa",
+        "label": "NORP",
+        "start": 24,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, dalam sekejap mereka sudah dihajar dan dipukuli Arya Wrekodara beserta kedua putranya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 55,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "sentence": "Dalam keadaan babak belur, mereka pun memilih lari meninggalkan tempat itu menuju Kerajaan Hastina.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Kerajaan Hastina",
+        "label": "GPE",
+        "start": 82,
+        "end": 98
+      }
+    ]
+  },
+  {
+    "sentence": "Arya Wrekodara yang masih marah berniat membalas perbuatan Raden Gandawardaya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Arya Wrekodara",
+        "label": "PER",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 59,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "sentence": "Namun, Prabu Kresna dan Raden Arjuna datang mencegahnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 7,
+        "end": 19
+      },
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 24,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "sentence": "Prabu Kresna lalu memperkenalkan siapa sebenarnya Raden Gandawardaya dan kini semua kesalahpahaman telah berakhir.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Prabu Kresna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 50,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna maju memeluk Raden Gandawardaya dan Raden Gandakusuma dengan perasaan haru.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Raden Gandawardaya",
+        "label": "PER",
+        "start": 26,
+        "end": 44
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 49,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "sentence": "Dewi Grantangsasi juga ikut gembira melihat sang suami telah berkumpul dengan ayah dan saudaranya yang asli.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsasi",
+        "label": "PER",
+        "start": 0,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "sentence": "Ia bercerita bahwa dirinya memiliki saudari kembar bernama Dewi Grantangsari yang semoga bisa berjodoh dengan Raden Gandakusuma.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Dewi Grantangsari",
+        "label": "PER",
+        "start": 59,
+        "end": 76
+      },
+      {
+        "text": "Raden Gandakusuma",
+        "label": "PER",
+        "start": 110,
+        "end": 127
+      }
+    ]
+  },
+  {
+    "sentence": "Raden Arjuna senang mendengarnya dan merestui hal itu.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Raden Arjuna",
+        "label": "PER",
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "sentence": "Ia lalu mengajak mereka bertiga dan juga Bagawan Wilawuk untuk singgah di istana Indraprasta, bertemu dengan para Pandawa lainnya.",
+    "status": "done",
+    "entities": [
+      {
+        "text": "Bagawan Wilawuk",
+        "label": "PER",
+        "start": 41,
+        "end": 56
+      },
+      {
+        "text": "istana Indraprasta",
+        "label": "FAC",
+        "start": 74,
+        "end": 92
+      },
+      {
+        "text": "Pandawa",
+        "label": "NORP",
+        "start": 114,
+        "end": 121
+      }
+    ]
+  }
+]
