@@ -2,7 +2,6 @@ package controllers
 
 import (
 	"backend/config"
-	_ "backend/docs"
 	"backend/models"
 	"net/http"
 	"strconv"
@@ -19,16 +18,7 @@ type LeaderboardEntry struct {
 	HighestScore          float64 `json:"highest_score"`
 }
 
-// GetLeaderboard godoc
-// @Summary Retrieve leaderboard
-// @Description Get leaderboard with optional limit
-// @Tags Leaderboard
-// @Accept json
-// @Produce json
-// @Param limit query int false "Limit the number of results (default: 10)"
-// @Success 200 {object} map[string]interface{}
-// @Failure 500 {object} map[string]string
-// @Router /api/leaderboard [get]
+// GetLeaderboard returns top users by average score
 func GetLeaderboard(c *gin.Context) {
 	limitStr := c.DefaultQuery("limit", "10")
 	limit, err := strconv.Atoi(limitStr)
@@ -66,26 +56,6 @@ func GetLeaderboard(c *gin.Context) {
 		"data":    entries,
 	})
 }
-
-type UserQuizHistoryEntry struct {
-	QuizID       uint    `json:"quiz_id"`
-	StoryID      uint    `json:"story_id"`
-	TotalScore   float64 `json:"total_score"`
-	MaxScore     float64 `json:"max_score"`
-	PercentScore float64 `json:"percent_score"`
-	CreatedAt    string  `json:"created_at"`
-}
-
-// GetUserRanking godoc
-// @Summary Get user ranking
-// @Description Retrieve ranking data for a specific user
-// @Tags Leaderboard
-// @Produce json
-// @Param user_id path string true "User ID"
-// @Success 200 {object} map[string]interface{}
-// @Failure 404 {object} map[string]string
-// @Failure 500 {object} map[string]string
-// @Router /api/leaderboard/{user_id} [get]
 func GetUserRanking(c *gin.Context) {
 	userID := c.Param("user_id")
 
@@ -119,16 +89,14 @@ func GetUserRanking(c *gin.Context) {
 	})
 }
 
-// GetUserQuizHistory godoc
-// @Summary Get user quiz history
-// @Description Retrieve latest quiz history of a user
-// @Tags Quiz
-// @Param user_id path string true "User ID"
-// @Param limit query int false "Limit the number of records (default: 20)"
-// @Produce json
-// @Success 200 {object} map[string]interface{}
-// @Failure 500 {object} map[string]string
-// @Router /api/quiz/history/{user_id} [get]
+type UserQuizHistoryEntry struct {
+	QuizID       uint    `json:"quiz_id"`
+	StoryID      uint    `json:"story_id"`
+	TotalScore   float64 `json:"total_score"`
+	MaxScore     float64 `json:"max_score"`
+	PercentScore float64 `json:"percent_score"`
+	CreatedAt    string  `json:"created_at"`
+}
 func GetUserQuizHistory(c *gin.Context) {
 	userID := c.Param("user_id")
 	limitStr := c.DefaultQuery("limit", "20")
@@ -178,17 +146,6 @@ type QuizDetailEntry struct {
 	Similarity    float64 `json:"similarity"`
 }
 
-// GetQuizDetails godoc
-// @Summary Get quiz details
-// @Description Get detailed user answer history of a quiz
-// @Tags Quiz
-// @Param quiz_id path int true "Quiz ID"
-// @Produce json
-// @Success 200 {object} map[string]interface{}
-// @Failure 400 {object} map[string]string
-// @Failure 404 {object} map[string]string
-// @Failure 500 {object} map[string]string
-// @Router /api/quiz/details/{quiz_id} [get]
 func GetQuizDetails(c *gin.Context) {
 	quizIDStr := c.Param("quiz_id")
 	quizID, err := strconv.ParseUint(quizIDStr, 10, 32)
